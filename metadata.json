@@ -1,0 +1,5 @@
+{
+  "name": "SmartRFID Campus",
+  "description": "A complete institution management system powered by real-time RFID tracking for attendance, payments, and access control.",
+  "requestFramePermissions": []
+}
